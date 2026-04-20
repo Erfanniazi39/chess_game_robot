@@ -1,0 +1,58 @@
+[0.014s] Invoking command in '/home/legionaire/chess_game/build/robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/legionaire/chess_game/src/robot_description -DCMAKE_INSTALL_PREFIX=/home/legionaire/chess_game/install/robot_description
+[0.158s] -- The C compiler identification is GNU 13.3.0
+[0.334s] -- The CXX compiler identification is GNU 13.3.0
+[0.366s] -- Detecting C compiler ABI info
+[0.537s] -- Detecting C compiler ABI info - done
+[0.551s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.552s] -- Detecting C compile features
+[0.552s] -- Detecting C compile features - done
+[0.565s] -- Detecting CXX compiler ABI info
+[0.775s] -- Detecting CXX compiler ABI info - done
+[0.804s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.805s] -- Detecting CXX compile features
+[0.807s] -- Detecting CXX compile features - done
+[0.839s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.202s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.434s] -- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[1.697s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.697s] -- Configured 'flake8' exclude dirs and/or files: 
+[1.701s] -- Added test 'lint_cmake' to check CMake code style
+[1.703s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.709s] -- Added test 'xmllint' to check XML markup files
+[1.716s] -- Configuring done (1.7s)
+[1.726s] -- Generating done (0.0s)
+[1.733s] -- Build files have been written to: /home/legionaire/chess_game/build/robot_description
+[1.745s] Invoked command in '/home/legionaire/chess_game/build/robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/legionaire/chess_game/src/robot_description -DCMAKE_INSTALL_PREFIX=/home/legionaire/chess_game/install/robot_description
+[1.750s] Invoking command in '/home/legionaire/chess_game/build/robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/legionaire/chess_game/build/robot_description -- -j8 -l8
+[1.838s] Invoked command in '/home/legionaire/chess_game/build/robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/legionaire/chess_game/build/robot_description -- -j8 -l8
+[1.851s] Invoking command in '/home/legionaire/chess_game/build/robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/legionaire/chess_game/build/robot_description
+[1.861s] -- Install configuration: ""
+[1.861s] -- Installing: /home/legionaire/chess_game/install/robot_description/share/robot_description/launch
+[1.861s] -- Installing: /home/legionaire/chess_game/install/robot_description/share/robot_description/launch/description.launch.py
+[1.861s] -- Installing: /home/legionaire/chess_game/install/robot_description/share/robot_description/urdf
+[1.861s] -- Installing: /home/legionaire/chess_game/install/robot_description/share/robot_description/urdf/ur3.urdf.xacro
+[1.861s] -- Installing: /home/legionaire/chess_game/install/robot_description/share/robot_description/urdf/chess_dual_ur3.urdf.xacro
+[1.861s] -- Installing: /home/legionaire/chess_game/install/robot_description/share/robot_description/urdf/include
+[1.861s] -- Installing: /home/legionaire/chess_game/install/robot_description/share/robot_description/urdf/include/chess.ros2_control.xacro
+[1.862s] -- Installing: /home/legionaire/chess_game/install/robot_description/share/robot_description/urdf/include/chess.gz_ros2_control.xacro
+[1.862s] -- Installing: /home/legionaire/chess_game/install/robot_description/share/robot_description/urdf/include/gripper.urdf.xacro
+[1.862s] -- Installing: /home/legionaire/chess_game/install/robot_description/share/robot_description/config
+[1.862s] -- Installing: /home/legionaire/chess_game/install/robot_description/share/robot_description/config/controllers_black.yaml
+[1.862s] -- Installing: /home/legionaire/chess_game/install/robot_description/share/robot_description/config/controllers_white.yaml
+[1.862s] -- Installing: /home/legionaire/chess_game/install/robot_description/share/robot_description/rviz
+[1.862s] -- Installing: /home/legionaire/chess_game/install/robot_description/share/ament_index/resource_index/package_run_dependencies/robot_description
+[1.862s] -- Installing: /home/legionaire/chess_game/install/robot_description/share/ament_index/resource_index/parent_prefix_path/robot_description
+[1.863s] -- Installing: /home/legionaire/chess_game/install/robot_description/share/robot_description/environment/ament_prefix_path.sh
+[1.863s] -- Installing: /home/legionaire/chess_game/install/robot_description/share/robot_description/environment/ament_prefix_path.dsv
+[1.863s] -- Installing: /home/legionaire/chess_game/install/robot_description/share/robot_description/environment/path.sh
+[1.863s] -- Installing: /home/legionaire/chess_game/install/robot_description/share/robot_description/environment/path.dsv
+[1.863s] -- Installing: /home/legionaire/chess_game/install/robot_description/share/robot_description/local_setup.bash
+[1.864s] -- Installing: /home/legionaire/chess_game/install/robot_description/share/robot_description/local_setup.sh
+[1.864s] -- Installing: /home/legionaire/chess_game/install/robot_description/share/robot_description/local_setup.zsh
+[1.864s] -- Installing: /home/legionaire/chess_game/install/robot_description/share/robot_description/local_setup.dsv
+[1.864s] -- Installing: /home/legionaire/chess_game/install/robot_description/share/robot_description/package.dsv
+[1.866s] -- Installing: /home/legionaire/chess_game/install/robot_description/share/ament_index/resource_index/packages/robot_description
+[1.866s] -- Installing: /home/legionaire/chess_game/install/robot_description/share/robot_description/cmake/robot_descriptionConfig.cmake
+[1.866s] -- Installing: /home/legionaire/chess_game/install/robot_description/share/robot_description/cmake/robot_descriptionConfig-version.cmake
+[1.866s] -- Installing: /home/legionaire/chess_game/install/robot_description/share/robot_description/package.xml
+[1.870s] Invoked command in '/home/legionaire/chess_game/build/robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/legionaire/chess_game/build/robot_description

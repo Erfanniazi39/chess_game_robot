@@ -1,0 +1,242 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-870c423af660ac607d79.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "robotiq_2f_gripper_msgs__py",
+					"jsonFile" : "directory-robotiq_2f_gripper_msgs__py-82b56f15b5e0839f95d4.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/legionaire/chess_game/build/robotiq_2f_gripper_msgs/robotiq_2f_gripper_msgs__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "robotiq_2f_gripper_msgs",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_robotiq_2f_gripper_msgs_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_robotiq_2f_gripper_msgs_egg-1728834dc85d4f4788c6.json",
+					"name" : "ament_cmake_python_build_robotiq_2f_gripper_msgs_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_robotiq_2f_gripper_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_robotiq_2f_gripper_msgs-4f52cb327aa4cf64b98e.json",
+					"name" : "ament_cmake_python_copy_robotiq_2f_gripper_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robotiq_2f_gripper_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robotiq_2f_gripper_msgs-89786e703726556d446e.json",
+					"name" : "robotiq_2f_gripper_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robotiq_2f_gripper_msgs__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robotiq_2f_gripper_msgs__cpp-3fdc9e3c0adc8ca62387.json",
+					"name" : "robotiq_2f_gripper_msgs__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "robotiq_2f_gripper_msgs__py::@5e1a28cfe7cd79ec3adf",
+					"jsonFile" : "target-robotiq_2f_gripper_msgs__py-1a3226f281402510ec81.json",
+					"name" : "robotiq_2f_gripper_msgs__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robotiq_2f_gripper_msgs__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robotiq_2f_gripper_msgs__rosidl_generator_c-b0cd3d93242cbc3d00ec.json",
+					"name" : "robotiq_2f_gripper_msgs__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robotiq_2f_gripper_msgs__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robotiq_2f_gripper_msgs__rosidl_generator_py-d9a8f2f49d3c1d3cb429.json",
+					"name" : "robotiq_2f_gripper_msgs__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robotiq_2f_gripper_msgs__rosidl_generator_type_description::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robotiq_2f_gripper_msgs__rosidl_generator_type_description-403b9930025dd076d18d.json",
+					"name" : "robotiq_2f_gripper_msgs__rosidl_generator_type_description",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robotiq_2f_gripper_msgs__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robotiq_2f_gripper_msgs__rosidl_typesupport_c-6ce15ebf3e649a45de34.json",
+					"name" : "robotiq_2f_gripper_msgs__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robotiq_2f_gripper_msgs__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robotiq_2f_gripper_msgs__rosidl_typesupport_cpp-741f27b749cbdb55ac19.json",
+					"name" : "robotiq_2f_gripper_msgs__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robotiq_2f_gripper_msgs__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robotiq_2f_gripper_msgs__rosidl_typesupport_fastrtps_c-1c4213b38049ba3945cd.json",
+					"name" : "robotiq_2f_gripper_msgs__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robotiq_2f_gripper_msgs__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robotiq_2f_gripper_msgs__rosidl_typesupport_fastrtps_cpp-0fa030f1a1d2b9ce107f.json",
+					"name" : "robotiq_2f_gripper_msgs__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robotiq_2f_gripper_msgs__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robotiq_2f_gripper_msgs__rosidl_typesupport_introspection_c-ce9b595792f0896d77aa.json",
+					"name" : "robotiq_2f_gripper_msgs__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robotiq_2f_gripper_msgs__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robotiq_2f_gripper_msgs__rosidl_typesupport_introspection_cpp-a42d23b84dc0732b6512.json",
+					"name" : "robotiq_2f_gripper_msgs__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robotiq_2f_gripper_msgs_s__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robotiq_2f_gripper_msgs_s__rosidl_typesupport_c-52a5ae9234028c0821fc.json",
+					"name" : "robotiq_2f_gripper_msgs_s__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robotiq_2f_gripper_msgs_s__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robotiq_2f_gripper_msgs_s__rosidl_typesupport_fastrtps_c-f2d5b7cbfe6e7d988077.json",
+					"name" : "robotiq_2f_gripper_msgs_s__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robotiq_2f_gripper_msgs_s__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robotiq_2f_gripper_msgs_s__rosidl_typesupport_introspection_c-067479b7ea906bd63a47.json",
+					"name" : "robotiq_2f_gripper_msgs_s__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robotiq_2f_gripper_msgs_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robotiq_2f_gripper_msgs_uninstall-2bd9223d13a9e0fb1908.json",
+					"name" : "robotiq_2f_gripper_msgs_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-dcb4229538b28bb6ce4b.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/legionaire/chess_game/build/robotiq_2f_gripper_msgs",
+		"source" : "/home/legionaire/chess_game/src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_msgs"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

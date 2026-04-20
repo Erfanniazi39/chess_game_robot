@@ -1,0 +1,22 @@
+[0.012s] Invoking command in '/home/legionaire/chess_game/build/chess_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/legionaire/chess_game/build/chess_gazebo -- -j8 -l8
+[0.048s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.505s] [31mCMake Error at CMakeLists.txt:14 (find_package):
+[0.505s]   By not providing "Findgz_ros2_control.cmake" in CMAKE_MODULE_PATH this
+[0.505s]   project has asked CMake to find a package configuration file provided by
+[0.505s]   "gz_ros2_control", but CMake did not find one.
+[0.505s] 
+[0.506s]   Could not find a package configuration file provided by "gz_ros2_control"
+[0.506s]   with any of the following names:
+[0.506s] 
+[0.506s]     gz_ros2_controlConfig.cmake
+[0.506s]     gz_ros2_control-config.cmake
+[0.506s] 
+[0.507s]   Add the installation prefix of "gz_ros2_control" to CMAKE_PREFIX_PATH or
+[0.507s]   set "gz_ros2_control_DIR" to a directory containing one of the above files.
+[0.507s]   If "gz_ros2_control" provides a separate development package or SDK, be
+[0.507s]   sure it has been installed.
+[0.507s] 
+[0.507s] [0m
+[0.508s] -- Configuring incomplete, errors occurred!
+[0.510s] gmake: *** [Makefile:226: cmake_check_build_system] Error 1
+[0.514s] Invoked command in '/home/legionaire/chess_game/build/chess_gazebo' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/legionaire/chess_game/build/chess_gazebo -- -j8 -l8

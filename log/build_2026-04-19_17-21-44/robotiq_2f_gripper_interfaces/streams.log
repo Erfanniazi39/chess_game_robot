@@ -1,0 +1,43 @@
+[0.026s] Invoking command in '/home/legionaire/chess_game/build/robotiq_2f_gripper_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/legionaire/chess_game/src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_interfaces -DCMAKE_INSTALL_PREFIX=/home/legionaire/chess_game/install/robotiq_2f_gripper_interfaces
+[0.150s] -- The CXX compiler identification is GNU 13.3.0
+[0.165s] -- Detecting CXX compiler ABI info
+[0.253s] -- Detecting CXX compiler ABI info - done
+[0.263s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.263s] -- Detecting CXX compile features
+[0.264s] -- Detecting CXX compile features - done
+[0.288s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.431s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.572s] -- Found hardware_interface: 4.42.2 (/opt/ros/jazzy/share/hardware_interface/cmake)
+[0.664s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.682s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.709s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.737s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.013s] -- Found TinyXML2 via Config file: /usr/lib/x86_64-linux-gnu/cmake/tinyxml2
+[1.102s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.109s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.158s] -- Found TinyXML2 via Config file: /usr/lib/x86_64-linux-gnu/cmake/tinyxml2
+[1.209s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.212s] -- Found TinyXML2 via Config file: /usr/lib/x86_64-linux-gnu/cmake/tinyxml2
+[1.228s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[1.231s] -- Found TinyXML2 via Config file: /usr/lib/x86_64-linux-gnu/cmake/tinyxml2
+[1.238s] -- Found TinyXML2 via Config file: /usr/lib/x86_64-linux-gnu/cmake/tinyxml2
+[1.247s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.609s] [31mCMake Error at CMakeLists.txt:18 (find_package):
+[1.609s]   By not providing "Findserial.cmake" in CMAKE_MODULE_PATH this project has
+[1.610s]   asked CMake to find a package configuration file provided by "serial", but
+[1.610s]   CMake did not find one.
+[1.610s] 
+[1.610s]   Could not find a package configuration file provided by "serial" with any
+[1.610s]   of the following names:
+[1.610s] 
+[1.610s]     serialConfig.cmake
+[1.610s]     serial-config.cmake
+[1.610s] 
+[1.610s]   Add the installation prefix of "serial" to CMAKE_PREFIX_PATH or set
+[1.610s]   "serial_DIR" to a directory containing one of the above files.  If "serial"
+[1.610s]   provides a separate development package or SDK, be sure it has been
+[1.611s]   installed.
+[1.611s] 
+[1.611s] [0m
+[1.611s] -- Configuring incomplete, errors occurred!
+[1.617s] Invoked command in '/home/legionaire/chess_game/build/robotiq_2f_gripper_interfaces' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/legionaire/chess_game/src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_interfaces -DCMAKE_INSTALL_PREFIX=/home/legionaire/chess_game/install/robotiq_2f_gripper_interfaces

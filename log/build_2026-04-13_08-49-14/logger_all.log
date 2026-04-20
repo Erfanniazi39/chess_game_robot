@@ -1,0 +1,304 @@
+[0.080s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'chess_gazebo', 'robot_description']
+[0.080s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['chess_gazebo', 'robot_description'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7ee6e9c4b380>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7ee6e9df9130>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7ee6e9df9130>>, mixin_verb=('build',))
+[0.107s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.107s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.107s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.107s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.107s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.108s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.108s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/legionaire/chess_game'
+[0.108s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.108s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.108s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.108s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.108s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.108s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.108s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.108s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.108s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(src/chess_gazebo) by extensions ['ignore', 'ignore_ament_install']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(src/chess_gazebo) by extension 'ignore'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(src/chess_gazebo) by extension 'ignore_ament_install'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(src/chess_gazebo) by extensions ['colcon_pkg']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(src/chess_gazebo) by extension 'colcon_pkg'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(src/chess_gazebo) by extensions ['colcon_meta']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(src/chess_gazebo) by extension 'colcon_meta'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(src/chess_gazebo) by extensions ['ros']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(src/chess_gazebo) by extension 'ros'
+[0.129s] DEBUG:colcon.colcon_core.package_identification:Package 'src/chess_gazebo' with type 'ros.ament_cmake' and name 'chess_gazebo'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(src/chess_moveit) by extensions ['ignore', 'ignore_ament_install']
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(src/chess_moveit) by extension 'ignore'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(src/chess_moveit) by extension 'ignore_ament_install'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(src/chess_moveit) by extensions ['colcon_pkg']
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(src/chess_moveit) by extension 'colcon_pkg'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(src/chess_moveit) by extensions ['colcon_meta']
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(src/chess_moveit) by extension 'colcon_meta'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(src/chess_moveit) by extensions ['ros']
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(src/chess_moveit) by extension 'ros'
+[0.131s] DEBUG:colcon.colcon_core.package_identification:Package 'src/chess_moveit' with type 'ros.ament_cmake' and name 'chess_moveit'
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_control) by extensions ['ignore', 'ignore_ament_install']
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_control) by extension 'ignore'
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_control) by extension 'ignore_ament_install'
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_control) by extensions ['colcon_pkg']
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_control) by extension 'colcon_pkg'
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_control) by extensions ['colcon_meta']
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_control) by extension 'colcon_meta'
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_control) by extensions ['ros']
+[0.132s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_control) by extension 'ros'
+[0.133s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_control' with type 'ros.ament_cmake' and name 'robot_control'
+[0.133s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['ignore', 'ignore_ament_install']
+[0.133s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'ignore'
+[0.133s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'ignore_ament_install'
+[0.133s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['colcon_pkg']
+[0.133s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'colcon_pkg'
+[0.133s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['colcon_meta']
+[0.133s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'colcon_meta'
+[0.133s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['ros']
+[0.133s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'ros'
+[0.134s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_description' with type 'ros.ament_cmake' and name 'robot_description'
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_movement) by extensions ['ignore', 'ignore_ament_install']
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_movement) by extension 'ignore'
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_movement) by extension 'ignore_ament_install'
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_movement) by extensions ['colcon_pkg']
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_movement) by extension 'colcon_pkg'
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_movement) by extensions ['colcon_meta']
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_movement) by extension 'colcon_meta'
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_movement) by extensions ['ros']
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_movement) by extension 'ros'
+[0.134s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_movement' with type 'ros.ament_python' and name 'robot_movement'
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2) by extension 'ignore'
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2) by extension 'ignore_ament_install'
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2) by extensions ['colcon_pkg']
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2) by extension 'colcon_pkg'
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2) by extensions ['colcon_meta']
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2) by extension 'colcon_meta'
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2) by extensions ['ros']
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2) by extension 'ros'
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2) by extensions ['cmake', 'python']
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2) by extension 'cmake'
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2) by extension 'python'
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2) by extensions ['python_setup_py']
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2) by extension 'python_setup_py'
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_description) by extensions ['ignore', 'ignore_ament_install']
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_description) by extension 'ignore'
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_description) by extension 'ignore_ament_install'
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_description) by extensions ['colcon_pkg']
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_description) by extension 'colcon_pkg'
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_description) by extensions ['colcon_meta']
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_description) by extension 'colcon_meta'
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_description) by extensions ['ros']
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_description) by extension 'ros'
+[0.136s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_description' with type 'ros.ament_cmake' and name 'robotiq_2f_gripper_description'
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_hardware) by extensions ['ignore', 'ignore_ament_install']
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_hardware) by extension 'ignore'
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_hardware) by extension 'ignore_ament_install'
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_hardware) by extensions ['colcon_pkg']
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_hardware) by extension 'colcon_pkg'
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_hardware) by extensions ['colcon_meta']
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_hardware) by extension 'colcon_meta'
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_hardware) by extensions ['ros']
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_hardware) by extension 'ros'
+[0.137s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_hardware' with type 'ros.ament_cmake' and name 'robotiq_2f_gripper_hardware'
+[0.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_interfaces) by extension 'ignore'
+[0.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_interfaces) by extension 'ignore_ament_install'
+[0.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_interfaces) by extensions ['colcon_pkg']
+[0.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_interfaces) by extension 'colcon_pkg'
+[0.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_interfaces) by extensions ['colcon_meta']
+[0.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_interfaces) by extension 'colcon_meta'
+[0.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_interfaces) by extensions ['ros']
+[0.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_interfaces) by extension 'ros'
+[0.137s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_interfaces' with type 'ros.ament_cmake' and name 'robotiq_2f_gripper_interfaces'
+[0.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_msgs) by extension 'ignore'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_msgs) by extension 'ignore_ament_install'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_msgs) by extensions ['colcon_pkg']
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_msgs) by extension 'colcon_pkg'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_msgs) by extensions ['colcon_meta']
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_msgs) by extension 'colcon_meta'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_msgs) by extensions ['ros']
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_msgs) by extension 'ros'
+[0.138s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_msgs' with type 'ros.ament_cmake' and name 'robotiq_2f_gripper_msgs'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/serial-ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/serial-ros2) by extension 'ignore'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/serial-ros2) by extension 'ignore_ament_install'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/serial-ros2) by extensions ['colcon_pkg']
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/serial-ros2) by extension 'colcon_pkg'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/serial-ros2) by extensions ['colcon_meta']
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/serial-ros2) by extension 'colcon_meta'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/serial-ros2) by extensions ['ros']
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/serial-ros2) by extension 'ros'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/serial-ros2) by extensions ['cmake', 'python']
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/serial-ros2) by extension 'cmake'
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/serial-ros2) by extension 'python'
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/serial-ros2) by extensions ['python_setup_py']
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_2f_gripper_ros2/serial-ros2) by extension 'python_setup_py'
+[0.139s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.139s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.139s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.139s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.139s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.153s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'robot_control' in 'src/robot_control'
+[0.153s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'robot_movement' in 'src/robot_movement'
+[0.153s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'robotiq_2f_gripper_description' in 'src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_description'
+[0.153s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'robotiq_2f_gripper_interfaces' in 'src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_interfaces'
+[0.153s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'robotiq_2f_gripper_msgs' in 'src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_msgs'
+[0.153s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'robotiq_2f_gripper_hardware' in 'src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_hardware'
+[0.153s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'chess_moveit' in 'src/chess_moveit'
+[0.153s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.153s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.154s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.154s] Level 5:colcon.colcon_core.verb:set package 'chess_gazebo' build argument 'cmake_args' from command line to 'None'
+[0.154s] Level 5:colcon.colcon_core.verb:set package 'chess_gazebo' build argument 'cmake_target' from command line to 'None'
+[0.154s] Level 5:colcon.colcon_core.verb:set package 'chess_gazebo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.154s] Level 5:colcon.colcon_core.verb:set package 'chess_gazebo' build argument 'cmake_clean_cache' from command line to 'False'
+[0.154s] Level 5:colcon.colcon_core.verb:set package 'chess_gazebo' build argument 'cmake_clean_first' from command line to 'False'
+[0.154s] Level 5:colcon.colcon_core.verb:set package 'chess_gazebo' build argument 'cmake_force_configure' from command line to 'False'
+[0.154s] Level 5:colcon.colcon_core.verb:set package 'chess_gazebo' build argument 'ament_cmake_args' from command line to 'None'
+[0.154s] Level 5:colcon.colcon_core.verb:set package 'chess_gazebo' build argument 'catkin_cmake_args' from command line to 'None'
+[0.154s] Level 5:colcon.colcon_core.verb:set package 'chess_gazebo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.154s] DEBUG:colcon.colcon_core.verb:Building package 'chess_gazebo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/legionaire/chess_game/build/chess_gazebo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/legionaire/chess_game/install/chess_gazebo', 'merge_install': False, 'path': '/home/legionaire/chess_game/src/chess_gazebo', 'symlink_install': False, 'test_result_base': None}
+[0.154s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_args' from command line to 'None'
+[0.154s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_target' from command line to 'None'
+[0.154s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.154s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.154s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.154s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.155s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.155s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.155s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.155s] DEBUG:colcon.colcon_core.verb:Building package 'robot_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/legionaire/chess_game/build/robot_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/legionaire/chess_game/install/robot_description', 'merge_install': False, 'path': '/home/legionaire/chess_game/src/robot_description', 'symlink_install': False, 'test_result_base': None}
+[0.155s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.155s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.155s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/legionaire/chess_game/src/chess_gazebo' with build type 'ament_cmake'
+[0.156s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/legionaire/chess_game/src/chess_gazebo'
+[0.157s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.157s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.157s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.158s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/legionaire/chess_game/src/robot_description' with build type 'ament_cmake'
+[0.158s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/legionaire/chess_game/src/robot_description'
+[0.158s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.158s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.162s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/legionaire/chess_game/build/chess_gazebo': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/legionaire/chess_game/build/chess_gazebo -- -j8 -l8
+[0.166s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/legionaire/chess_game/build/robot_description': AMENT_PREFIX_PATH=/home/legionaire/chess_game/install/robotiq_2f_gripper_description CMAKE_PREFIX_PATH=/home/legionaire/chess_game/install/robotiq_2f_gripper_description DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/legionaire/chess_game/build/robot_description -- -j8 -l8
+[0.189s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/legionaire/chess_game/build/robot_description' returned '0': AMENT_PREFIX_PATH=/home/legionaire/chess_game/install/robotiq_2f_gripper_description CMAKE_PREFIX_PATH=/home/legionaire/chess_game/install/robotiq_2f_gripper_description DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/legionaire/chess_game/build/robot_description -- -j8 -l8
+[0.196s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/legionaire/chess_game/build/robot_description': AMENT_PREFIX_PATH=/home/legionaire/chess_game/install/robotiq_2f_gripper_description CMAKE_PREFIX_PATH=/home/legionaire/chess_game/install/robotiq_2f_gripper_description DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/legionaire/chess_game/build/robot_description
+[0.197s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/legionaire/chess_game/build/chess_gazebo' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/legionaire/chess_game/build/chess_gazebo -- -j8 -l8
+[0.198s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/legionaire/chess_game/build/chess_gazebo': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/legionaire/chess_game/build/chess_gazebo
+[0.204s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_description)
+[0.209s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/legionaire/chess_game/build/robot_description' returned '0': AMENT_PREFIX_PATH=/home/legionaire/chess_game/install/robotiq_2f_gripper_description CMAKE_PREFIX_PATH=/home/legionaire/chess_game/install/robotiq_2f_gripper_description DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/legionaire/chess_game/build/robot_description
+[0.214s] Level 1:colcon.colcon_core.environment:checking '/home/legionaire/chess_game/install/robot_description' for CMake module files
+[0.214s] Level 1:colcon.colcon_core.environment:checking '/home/legionaire/chess_game/install/robot_description' for CMake config files
+[0.214s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_description', 'cmake_prefix_path')
+[0.215s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/legionaire/chess_game/install/robot_description/share/robot_description/hook/cmake_prefix_path.ps1'
+[0.215s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/legionaire/chess_game/install/robot_description/share/robot_description/hook/cmake_prefix_path.dsv'
+[0.215s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/legionaire/chess_game/install/robot_description/share/robot_description/hook/cmake_prefix_path.sh'
+[0.216s] Level 1:colcon.colcon_core.environment:checking '/home/legionaire/chess_game/install/robot_description/bin'
+[0.216s] Level 1:colcon.colcon_core.environment:checking '/home/legionaire/chess_game/install/robot_description/lib/pkgconfig/robot_description.pc'
+[0.217s] Level 1:colcon.colcon_core.environment:checking '/home/legionaire/chess_game/install/robot_description/lib/python3.12/site-packages'
+[0.218s] Level 1:colcon.colcon_core.environment:checking '/home/legionaire/chess_game/install/robot_description/bin'
+[0.218s] INFO:colcon.colcon_core.shell:Creating package script '/home/legionaire/chess_game/install/robot_description/share/robot_description/package.ps1'
+[0.218s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/legionaire/chess_game/install/robot_description/share/robot_description/package.dsv'
+[0.219s] INFO:colcon.colcon_core.shell:Creating package script '/home/legionaire/chess_game/install/robot_description/share/robot_description/package.sh'
+[0.219s] INFO:colcon.colcon_core.shell:Creating package script '/home/legionaire/chess_game/install/robot_description/share/robot_description/package.bash'
+[0.220s] INFO:colcon.colcon_core.shell:Creating package script '/home/legionaire/chess_game/install/robot_description/share/robot_description/package.zsh'
+[0.220s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/legionaire/chess_game/install/robot_description/share/colcon-core/packages/robot_description)
+[0.220s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_description)
+[0.220s] Level 1:colcon.colcon_core.environment:checking '/home/legionaire/chess_game/install/robot_description' for CMake module files
+[0.221s] Level 1:colcon.colcon_core.environment:checking '/home/legionaire/chess_game/install/robot_description' for CMake config files
+[0.221s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_description', 'cmake_prefix_path')
+[0.221s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/legionaire/chess_game/install/robot_description/share/robot_description/hook/cmake_prefix_path.ps1'
+[0.221s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/legionaire/chess_game/install/robot_description/share/robot_description/hook/cmake_prefix_path.dsv'
+[0.221s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/legionaire/chess_game/install/robot_description/share/robot_description/hook/cmake_prefix_path.sh'
+[0.222s] Level 1:colcon.colcon_core.environment:checking '/home/legionaire/chess_game/install/robot_description/bin'
+[0.222s] Level 1:colcon.colcon_core.environment:checking '/home/legionaire/chess_game/install/robot_description/lib/pkgconfig/robot_description.pc'
+[0.222s] Level 1:colcon.colcon_core.environment:checking '/home/legionaire/chess_game/install/robot_description/lib/python3.12/site-packages'
+[0.222s] Level 1:colcon.colcon_core.environment:checking '/home/legionaire/chess_game/install/robot_description/bin'
+[0.222s] INFO:colcon.colcon_core.shell:Creating package script '/home/legionaire/chess_game/install/robot_description/share/robot_description/package.ps1'
+[0.223s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/legionaire/chess_game/install/robot_description/share/robot_description/package.dsv'
+[0.223s] INFO:colcon.colcon_core.shell:Creating package script '/home/legionaire/chess_game/install/robot_description/share/robot_description/package.sh'
+[0.223s] INFO:colcon.colcon_core.shell:Creating package script '/home/legionaire/chess_game/install/robot_description/share/robot_description/package.bash'
+[0.223s] INFO:colcon.colcon_core.shell:Creating package script '/home/legionaire/chess_game/install/robot_description/share/robot_description/package.zsh'
+[0.224s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/legionaire/chess_game/install/robot_description/share/colcon-core/packages/robot_description)
+[0.224s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(chess_gazebo)
+[0.224s] Level 1:colcon.colcon_core.environment:checking '/home/legionaire/chess_game/install/chess_gazebo' for CMake module files
+[0.225s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/legionaire/chess_game/build/chess_gazebo' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/legionaire/chess_game/build/chess_gazebo
+[0.225s] Level 1:colcon.colcon_core.environment:checking '/home/legionaire/chess_game/install/chess_gazebo' for CMake config files
+[0.225s] Level 1:colcon.colcon_core.shell:create_environment_hook('chess_gazebo', 'cmake_prefix_path')
+[0.226s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/legionaire/chess_game/install/chess_gazebo/share/chess_gazebo/hook/cmake_prefix_path.ps1'
+[0.226s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/legionaire/chess_game/install/chess_gazebo/share/chess_gazebo/hook/cmake_prefix_path.dsv'
+[0.226s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/legionaire/chess_game/install/chess_gazebo/share/chess_gazebo/hook/cmake_prefix_path.sh'
+[0.226s] Level 1:colcon.colcon_core.environment:checking '/home/legionaire/chess_game/install/chess_gazebo/bin'
+[0.227s] Level 1:colcon.colcon_core.environment:checking '/home/legionaire/chess_game/install/chess_gazebo/lib/pkgconfig/chess_gazebo.pc'
+[0.227s] Level 1:colcon.colcon_core.environment:checking '/home/legionaire/chess_game/install/chess_gazebo/lib/python3.12/site-packages'
+[0.227s] Level 1:colcon.colcon_core.environment:checking '/home/legionaire/chess_game/install/chess_gazebo/bin'
+[0.227s] INFO:colcon.colcon_core.shell:Creating package script '/home/legionaire/chess_game/install/chess_gazebo/share/chess_gazebo/package.ps1'
+[0.227s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/legionaire/chess_game/install/chess_gazebo/share/chess_gazebo/package.dsv'
+[0.228s] INFO:colcon.colcon_core.shell:Creating package script '/home/legionaire/chess_game/install/chess_gazebo/share/chess_gazebo/package.sh'
+[0.228s] INFO:colcon.colcon_core.shell:Creating package script '/home/legionaire/chess_game/install/chess_gazebo/share/chess_gazebo/package.bash'
+[0.228s] INFO:colcon.colcon_core.shell:Creating package script '/home/legionaire/chess_game/install/chess_gazebo/share/chess_gazebo/package.zsh'
+[0.228s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/legionaire/chess_game/install/chess_gazebo/share/colcon-core/packages/chess_gazebo)
+[0.229s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(chess_gazebo)
+[0.229s] Level 1:colcon.colcon_core.environment:checking '/home/legionaire/chess_game/install/chess_gazebo' for CMake module files
+[0.229s] Level 1:colcon.colcon_core.environment:checking '/home/legionaire/chess_game/install/chess_gazebo' for CMake config files
+[0.230s] Level 1:colcon.colcon_core.shell:create_environment_hook('chess_gazebo', 'cmake_prefix_path')
+[0.230s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/legionaire/chess_game/install/chess_gazebo/share/chess_gazebo/hook/cmake_prefix_path.ps1'
+[0.231s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/legionaire/chess_game/install/chess_gazebo/share/chess_gazebo/hook/cmake_prefix_path.dsv'
+[0.231s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/legionaire/chess_game/install/chess_gazebo/share/chess_gazebo/hook/cmake_prefix_path.sh'
+[0.231s] Level 1:colcon.colcon_core.environment:checking '/home/legionaire/chess_game/install/chess_gazebo/bin'
+[0.232s] Level 1:colcon.colcon_core.environment:checking '/home/legionaire/chess_game/install/chess_gazebo/lib/pkgconfig/chess_gazebo.pc'
+[0.232s] Level 1:colcon.colcon_core.environment:checking '/home/legionaire/chess_game/install/chess_gazebo/lib/python3.12/site-packages'
+[0.232s] Level 1:colcon.colcon_core.environment:checking '/home/legionaire/chess_game/install/chess_gazebo/bin'
+[0.232s] INFO:colcon.colcon_core.shell:Creating package script '/home/legionaire/chess_game/install/chess_gazebo/share/chess_gazebo/package.ps1'
+[0.233s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/legionaire/chess_game/install/chess_gazebo/share/chess_gazebo/package.dsv'
+[0.233s] INFO:colcon.colcon_core.shell:Creating package script '/home/legionaire/chess_game/install/chess_gazebo/share/chess_gazebo/package.sh'
+[0.234s] INFO:colcon.colcon_core.shell:Creating package script '/home/legionaire/chess_game/install/chess_gazebo/share/chess_gazebo/package.bash'
+[0.234s] INFO:colcon.colcon_core.shell:Creating package script '/home/legionaire/chess_game/install/chess_gazebo/share/chess_gazebo/package.zsh'
+[0.235s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/legionaire/chess_game/install/chess_gazebo/share/colcon-core/packages/chess_gazebo)
+[0.235s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[0.235s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[0.235s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[0.235s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[0.240s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[0.240s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[0.240s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[0.249s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[0.249s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/legionaire/chess_game/install/local_setup.ps1'
+[0.251s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/legionaire/chess_game/install/_local_setup_util_ps1.py'
+[0.252s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/legionaire/chess_game/install/setup.ps1'
+[0.253s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/legionaire/chess_game/install/local_setup.sh'
+[0.253s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/legionaire/chess_game/install/_local_setup_util_sh.py'
+[0.254s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/legionaire/chess_game/install/setup.sh'
+[0.255s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/legionaire/chess_game/install/local_setup.bash'
+[0.255s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/legionaire/chess_game/install/setup.bash'
+[0.256s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/legionaire/chess_game/install/local_setup.zsh'
+[0.256s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/legionaire/chess_game/install/setup.zsh'

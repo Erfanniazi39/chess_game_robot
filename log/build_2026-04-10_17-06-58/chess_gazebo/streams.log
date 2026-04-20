@@ -1,0 +1,27 @@
+[0.013s] Invoking command in '/home/legionaire/chess_game/build/chess_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/legionaire/chess_game/build/chess_gazebo -- -j8 -l8
+[0.083s] Invoked command in '/home/legionaire/chess_game/build/chess_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/legionaire/chess_game/build/chess_gazebo -- -j8 -l8
+[0.086s] Invoking command in '/home/legionaire/chess_game/build/chess_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/legionaire/chess_game/build/chess_gazebo
+[0.104s] -- Install configuration: ""
+[0.104s] -- Up-to-date: /home/legionaire/chess_game/install/chess_gazebo/share/chess_gazebo/config
+[0.104s] -- Up-to-date: /home/legionaire/chess_game/install/chess_gazebo/share/chess_gazebo/config/gz_bridge.yaml
+[0.104s] -- Up-to-date: /home/legionaire/chess_game/install/chess_gazebo/share/chess_gazebo/config/bridge.yaml
+[0.104s] -- Up-to-date: /home/legionaire/chess_game/install/chess_gazebo/share/chess_gazebo/launch
+[0.104s] -- Up-to-date: /home/legionaire/chess_game/install/chess_gazebo/share/chess_gazebo/launch/gazebo.launch.py
+[0.105s] -- Up-to-date: /home/legionaire/chess_game/install/chess_gazebo/share/chess_gazebo/worlds
+[0.105s] -- Up-to-date: /home/legionaire/chess_game/install/chess_gazebo/share/chess_gazebo/worlds/empty_world.world
+[0.105s] -- Up-to-date: /home/legionaire/chess_game/install/chess_gazebo/share/ament_index/resource_index/package_run_dependencies/chess_gazebo
+[0.105s] -- Up-to-date: /home/legionaire/chess_game/install/chess_gazebo/share/ament_index/resource_index/parent_prefix_path/chess_gazebo
+[0.105s] -- Up-to-date: /home/legionaire/chess_game/install/chess_gazebo/share/chess_gazebo/environment/ament_prefix_path.sh
+[0.105s] -- Up-to-date: /home/legionaire/chess_game/install/chess_gazebo/share/chess_gazebo/environment/ament_prefix_path.dsv
+[0.106s] -- Up-to-date: /home/legionaire/chess_game/install/chess_gazebo/share/chess_gazebo/environment/path.sh
+[0.106s] -- Up-to-date: /home/legionaire/chess_game/install/chess_gazebo/share/chess_gazebo/environment/path.dsv
+[0.106s] -- Up-to-date: /home/legionaire/chess_game/install/chess_gazebo/share/chess_gazebo/local_setup.bash
+[0.107s] -- Up-to-date: /home/legionaire/chess_game/install/chess_gazebo/share/chess_gazebo/local_setup.sh
+[0.107s] -- Up-to-date: /home/legionaire/chess_game/install/chess_gazebo/share/chess_gazebo/local_setup.zsh
+[0.107s] -- Up-to-date: /home/legionaire/chess_game/install/chess_gazebo/share/chess_gazebo/local_setup.dsv
+[0.107s] -- Up-to-date: /home/legionaire/chess_game/install/chess_gazebo/share/chess_gazebo/package.dsv
+[0.107s] -- Up-to-date: /home/legionaire/chess_game/install/chess_gazebo/share/ament_index/resource_index/packages/chess_gazebo
+[0.107s] -- Up-to-date: /home/legionaire/chess_game/install/chess_gazebo/share/chess_gazebo/cmake/chess_gazeboConfig.cmake
+[0.108s] -- Up-to-date: /home/legionaire/chess_game/install/chess_gazebo/share/chess_gazebo/cmake/chess_gazeboConfig-version.cmake
+[0.108s] -- Up-to-date: /home/legionaire/chess_game/install/chess_gazebo/share/chess_gazebo/package.xml
+[0.135s] Invoked command in '/home/legionaire/chess_game/build/chess_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/legionaire/chess_game/build/chess_gazebo

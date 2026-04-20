@@ -1,0 +1,21 @@
+[0.007s] Invoking command in '/home/legionaire/chess_game/build/robot_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/legionaire/chess_game/src/robot_control -DCMAKE_INSTALL_PREFIX=/home/legionaire/chess_game/install/robot_control
+[0.083s] -- The C compiler identification is GNU 13.3.0
+[0.158s] -- The CXX compiler identification is GNU 13.3.0
+[0.173s] -- Detecting C compiler ABI info
+[0.241s] -- Detecting C compiler ABI info - done
+[0.247s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.248s] -- Detecting C compile features
+[0.248s] -- Detecting C compile features - done
+[0.255s] -- Detecting CXX compiler ABI info
+[0.325s] -- Detecting CXX compiler ABI info - done
+[0.332s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.332s] -- Detecting CXX compile features
+[0.332s] -- Detecting CXX compile features - done
+[0.340s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.453s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.575s] -- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.666s] -- Added test 'lint_cmake' to check CMake code style
+[0.667s] -- Added test 'xmllint' to check XML markup files
+[0.669s] -- Configuring done (0.7s)
+[0.671s] -- Generating done (0.0s)
+[0.673s] -- Build files have been written to: /home/legionaire/chess_game/build/robot_control

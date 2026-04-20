@@ -1,0 +1,4 @@
+Invoking command in '/home/legionaire/chess_game/build/ur_description_local': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/legionaire/chess_game/build/ur_description_local -- -j8 -l8
+Invoked command in '/home/legionaire/chess_game/build/ur_description_local' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/legionaire/chess_game/build/ur_description_local -- -j8 -l8
+Invoking command in '/home/legionaire/chess_game/build/ur_description_local': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/legionaire/chess_game/build/ur_description_local
+Invoked command in '/home/legionaire/chess_game/build/ur_description_local' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/legionaire/chess_game/build/ur_description_local

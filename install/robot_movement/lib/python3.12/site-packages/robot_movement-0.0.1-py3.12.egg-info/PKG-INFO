@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: robot-movement
+Version: 0.0.1
+Summary: Manual direct-joint movement demo for the UR white chess robot.
+Maintainer: legionaire
+Maintainer-email: eniazi39@gmail.com
+License: Apache-2.0

@@ -1,0 +1,34 @@
+[0.011s] Invoking command in '/home/legionaire/chess_game/build/chess_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/legionaire/chess_game/src/chess_gazebo -DCMAKE_INSTALL_PREFIX=/home/legionaire/chess_game/install/chess_gazebo
+[0.090s] -- The C compiler identification is GNU 13.3.0
+[0.166s] -- The CXX compiler identification is GNU 13.3.0
+[0.181s] -- Detecting C compiler ABI info
+[0.248s] -- Detecting C compiler ABI info - done
+[0.259s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.259s] -- Detecting C compile features
+[0.259s] -- Detecting C compile features - done
+[0.266s] -- Detecting CXX compiler ABI info
+[0.333s] -- Detecting CXX compiler ABI info - done
+[0.339s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.340s] -- Detecting CXX compile features
+[0.340s] -- Detecting CXX compile features - done
+[0.347s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.467s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.589s] [31mCMake Error at CMakeLists.txt:14 (find_package):
+[0.589s]   By not providing "Findgz_ros2_control.cmake" in CMAKE_MODULE_PATH this
+[0.589s]   project has asked CMake to find a package configuration file provided by
+[0.589s]   "gz_ros2_control", but CMake did not find one.
+[0.589s] 
+[0.589s]   Could not find a package configuration file provided by "gz_ros2_control"
+[0.589s]   with any of the following names:
+[0.589s] 
+[0.589s]     gz_ros2_controlConfig.cmake
+[0.589s]     gz_ros2_control-config.cmake
+[0.589s] 
+[0.589s]   Add the installation prefix of "gz_ros2_control" to CMAKE_PREFIX_PATH or
+[0.590s]   set "gz_ros2_control_DIR" to a directory containing one of the above files.
+[0.590s]   If "gz_ros2_control" provides a separate development package or SDK, be
+[0.590s]   sure it has been installed.
+[0.590s] 
+[0.590s] [0m
+[0.590s] -- Configuring incomplete, errors occurred!
+[0.592s] Invoked command in '/home/legionaire/chess_game/build/chess_gazebo' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/legionaire/chess_game/src/chess_gazebo -DCMAKE_INSTALL_PREFIX=/home/legionaire/chess_game/install/chess_gazebo
