@@ -1,0 +1,52 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://wiki.ros.org/xacro" name="chess_ur3">
+  <xacro:arg name="prefix" default="ur_"/>
+  <xacro:arg name="controller_ns" default="ur"/>
+  <xacro:arg name="parent" default="world"/>
+  <xacro:arg name="xyz" default="0 0 0"/>
+  <xacro:arg name="rpy" default="0 0 0"/>
+  <xacro:arg name="controllers_file" default=""/>
+
+  <xacro:include filename="$(find ur_description)/urdf/ur_macro.xacro"/>
+  <xacro:include filename="$(find robot_description)/urdf/include/chess.ros2_control.xacro"/>
+  <xacro:include filename="$(find robot_description)/urdf/include/chess.gz_ros2_control.xacro"/>
+
+  <xacro:macro name="chess_ur3_instance" params="prefix controller_ns parent xyz rpy controllers_file:=''">
+    <link name="${prefix}base_footprint"/>
+
+    <joint name="${prefix}base_mount_joint" type="fixed">
+      <parent link="${parent}"/>
+      <child link="${prefix}base_footprint"/>
+      <origin xyz="${xyz}" rpy="${rpy}"/>
+    </joint>
+
+    <xacro:ur_robot
+      name="${prefix}ur3"
+      tf_prefix="${prefix}"
+      parent="${prefix}base_footprint"
+      joint_limits_parameters_file="$(find ur_description)/config/ur3/joint_limits.yaml"
+      kinematics_parameters_file="$(find ur_description)/config/ur3/default_kinematics.yaml"
+      physical_parameters_file="$(find ur_description)/config/ur3/physical_parameters.yaml"
+      visual_parameters_file="$(find ur_description)/config/ur3/visual_parameters.yaml"
+      safety_limits="false"
+      force_abs_paths="false">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+    </xacro:ur_robot>
+
+    <xacro:chess_ros2_control prefix="${prefix}"/>
+
+    <xacro:chess_gz_ros2_control
+      namespace="${controller_ns}"
+      controller_config="${controllers_file}"/>
+  </xacro:macro>
+
+  <link name="world"/>
+
+  <xacro:chess_ur3_instance
+    prefix="$(arg prefix)"
+    controller_ns="$(arg controller_ns)"
+    parent="$(arg parent)"
+    xyz="$(arg xyz)"
+    rpy="$(arg rpy)"
+    controllers_file="$(arg controllers_file)"/>
+</robot>

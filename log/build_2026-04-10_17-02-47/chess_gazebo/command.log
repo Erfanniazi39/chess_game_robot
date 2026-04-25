@@ -1,0 +1,2 @@
+Invoking command in '/home/legionaire/chess_game/build/chess_gazebo': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/legionaire/chess_game/src/chess_gazebo -DCMAKE_INSTALL_PREFIX=/home/legionaire/chess_game/install/chess_gazebo
+Invoked command in '/home/legionaire/chess_game/build/chess_gazebo' returned '1': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/legionaire/chess_game/src/chess_gazebo -DCMAKE_INSTALL_PREFIX=/home/legionaire/chess_game/install/chess_gazebo

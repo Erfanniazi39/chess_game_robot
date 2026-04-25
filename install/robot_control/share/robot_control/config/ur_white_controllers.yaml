@@ -1,0 +1,159 @@
+controller_manager:
+  ros__parameters:
+    update_rate: 50
+
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+    ur_white_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+
+    gripper_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+
+/white/controller_manager:
+  ros__parameters:
+    update_rate: 50
+
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+    ur_white_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+
+    gripper_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+
+ur_white_controller:
+  ros__parameters:
+    joints:
+      - ur_white_shoulder_pan_joint
+      - ur_white_shoulder_lift_joint
+      - ur_white_elbow_joint
+      - ur_white_wrist_1_joint
+      - ur_white_wrist_2_joint
+      - ur_white_wrist_3_joint
+    
+    command_interfaces:
+      - position
+    
+    state_interfaces:
+      - position
+      - velocity
+    
+    state_publish_rate: 50.0
+    action_monitor_rate: 20.0
+    allow_partial_joints_goal: false
+    open_loop_control: false
+    
+    constraints:
+      goal_time: 0.8
+      stopped_velocity_tolerance: 0.05
+      ur_white_shoulder_pan_joint:
+        trajectory: 0.14
+        goal: 0.01
+      ur_white_shoulder_lift_joint:
+        trajectory: 0.1
+        goal: 0.01
+      ur_white_elbow_joint:
+        trajectory: 0.1
+        goal: 0.01
+      ur_white_wrist_1_joint:
+        trajectory: 0.10
+        goal: 0.02
+      ur_white_wrist_2_joint:
+        trajectory: 0.10
+        goal: 0.03
+      ur_white_wrist_3_joint:
+        trajectory: 0.14
+        goal: 0.03
+
+gripper_controller:
+  ros__parameters:
+    joints:
+      - finger_joint
+    
+    command_interfaces:
+      - position
+    
+    state_interfaces:
+      - position
+      - velocity
+
+    state_publish_rate: 50.0
+    action_monitor_rate: 20.0
+    allow_partial_joints_goal: false
+    open_loop_control: false
+    
+    constraints:
+      stopped_velocity_tolerance: 0.1
+      finger_joint:
+        trajectory: 0.20
+        goal: 0.15
+
+/white/ur_white_controller:
+  ros__parameters:
+    joints:
+      - ur_white_shoulder_pan_joint
+      - ur_white_shoulder_lift_joint
+      - ur_white_elbow_joint
+      - ur_white_wrist_1_joint
+      - ur_white_wrist_2_joint
+      - ur_white_wrist_3_joint
+
+    command_interfaces:
+      - position
+
+    state_interfaces:
+      - position
+      - velocity
+
+    state_publish_rate: 50.0
+    action_monitor_rate: 20.0
+    allow_partial_joints_goal: false
+    open_loop_control: false
+
+    constraints:
+      goal_time: 0.8
+      stopped_velocity_tolerance: 0.05
+      ur_white_shoulder_pan_joint:
+        trajectory: 0.14
+        goal: 0.01
+      ur_white_shoulder_lift_joint:
+        trajectory: 0.1
+        goal: 0.01
+      ur_white_elbow_joint:
+        trajectory: 0.1
+        goal: 0.01
+      ur_white_wrist_1_joint:
+        trajectory: 0.10
+        goal: 0.02
+      ur_white_wrist_2_joint:
+        trajectory: 0.10
+        goal: 0.03
+      ur_white_wrist_3_joint:
+        trajectory: 0.14
+        goal: 0.03
+
+/white/gripper_controller:
+  ros__parameters:
+    joints:
+      - finger_joint
+
+    command_interfaces:
+      - position
+
+    state_interfaces:
+      - position
+      - velocity
+
+    state_publish_rate: 50.0
+    action_monitor_rate: 20.0
+    allow_partial_joints_goal: false
+    open_loop_control: false
+
+    constraints:
+      stopped_velocity_tolerance: 0.1
+      finger_joint:
+        trajectory: 0.20
+        goal: 0.15

@@ -1,0 +1,47 @@
+<?xml version="1.0"?>
+
+<robot xmlns:xacro="http://wiki.ros.org/xacro" name="ur_robot_black">
+
+    <xacro:arg name="base_x" default="0.0"/>
+    <xacro:arg name="base_y" default="0.0"/>
+    <xacro:arg name="base_z" default="0.0"/>
+    <xacro:arg name="base_yaw" default="0.0"/>
+
+    <xacro:include filename="$(find ur_description)/urdf/ur_macro.xacro"/>
+    <xacro:include filename="$(find robotiq_2f_gripper_description)/urdf/robotiq_2f_140.xacro"/>
+    <xacro:include filename="$(find robot_description)/urdf/include/ur_black.ros2_control.xacro"/>
+    <xacro:include filename="$(find robot_description)/urdf/include/ur_black.gz_ros2_control.xacro"/>
+
+    <link name="world"/>
+    <link name="base_link"/>
+
+    <joint name="world_to_base_link" type="fixed">
+        <parent link="world"/>
+        <child link="base_link"/>
+        <origin xyz="$(arg base_x) $(arg base_y) $(arg base_z)" rpy="0 0 $(arg base_yaw)"/>
+    </joint>
+
+
+    <xacro:ur_robot
+        name="ur3_black"
+        tf_prefix="ur_black_"
+        parent="base_link"
+        joint_limits_parameters_file="$(find ur_description)/config/ur3/joint_limits.yaml"
+        kinematics_parameters_file="$(find ur_description)/config/ur3/default_kinematics.yaml"
+        physical_parameters_file="$(find ur_description)/config/ur3/physical_parameters.yaml"
+        visual_parameters_file="$(find ur_description)/config/ur3/visual_parameters.yaml"
+        safety_limits="false"
+        force_abs_paths="false">
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+    </xacro:ur_robot>
+
+    <xacro:robotiq_2f_140 parent="ur_black_tool0" tf_prefix="">
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+    </xacro:robotiq_2f_140>
+    <xacro:if value="$(arg use_ros2_control)">
+        <xacro:ur_black_ros2_control/>
+        <xacro:ur_black_gz_ros2_control/>
+    </xacro:if>
+
+
+</robot>

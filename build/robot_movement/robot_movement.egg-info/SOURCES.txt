@@ -1,0 +1,15 @@
+README.md
+package.xml
+setup.cfg
+setup.py
+../../build/robot_movement/robot_movement.egg-info/PKG-INFO
+../../build/robot_movement/robot_movement.egg-info/SOURCES.txt
+../../build/robot_movement/robot_movement.egg-info/dependency_links.txt
+../../build/robot_movement/robot_movement.egg-info/entry_points.txt
+../../build/robot_movement/robot_movement.egg-info/requires.txt
+../../build/robot_movement/robot_movement.egg-info/top_level.txt
+../../build/robot_movement/robot_movement.egg-info/zip-safe
+launch/manual_pick_demo.launch.py
+resource/robot_movement
+robot_movement/__init__.py
+robot_movement/manual_pick_demo.py

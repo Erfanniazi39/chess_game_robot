@@ -1,0 +1,52 @@
+[0.000000] (-) TimerEvent: {}
+[0.000589] (-) JobUnselected: {'identifier': 'robot_control'}
+[0.000646] (chess_gazebo) JobQueued: {'identifier': 'chess_gazebo', 'dependencies': OrderedDict()}
+[0.000670] (chess_gazebo) JobStarted: {'identifier': 'chess_gazebo'}
+[0.005502] (chess_gazebo) JobProgress: {'identifier': 'chess_gazebo', 'progress': 'cmake'}
+[0.006140] (chess_gazebo) Command: {'cmd': ['/usr/bin/cmake', '/home/legionaire/chess_game/src/chess_gazebo', '-DCMAKE_INSTALL_PREFIX=/home/legionaire/chess_game/install/chess_gazebo'], 'cwd': '/home/legionaire/chess_game/build/chess_gazebo', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'legionaire', 'FONTCONFIG_PATH': '/etc/fonts', 'GIT_EDITOR': ':', 'GIO_MODULE_DIR': '/home/legionaire/snap/code/common/.cache/gio-modules', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/snap/code/232/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'GTK_EXE_PREFIX_VSCODE_SNAP_ORIG': '', 'GDK_BACKEND_VSCODE_SNAP_ORIG': '', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'HOME': '/home/legionaire', 'CHROME_DESKTOP': 'code.desktop', 'LOCPATH_VSCODE_SNAP_ORIG': '', 'TERM_PROGRAM_VERSION': '1.114.0', 'DESKTOP_SESSION': 'ubuntu', 'GTK_PATH': '/snap/code/232/usr/lib/x86_64-linux-gnu/gtk-3.0', 'XDG_DATA_HOME_VSCODE_SNAP_ORIG': '', 'GTK_IM_MODULE_FILE': '/home/legionaire/snap/code/common/.cache/immodules/immodules.cache', 'GIO_LAUNCHED_DESKTOP_FILE': '/var/lib/snapd/desktop/applications/code_code.desktop', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG': '', 'VSCODE_GIT_ASKPASS_MAIN': '/snap/code/232/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/snap/code/232/usr/share/code/code', 'MANAGERPID': '2166', 'SYSTEMD_EXEC_PID': '2478', 'IM_CONFIG_CHECK_ENV': '1', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '3360', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'LOGNAME': 'legionaire', 'JOURNAL_STREAM': '9:20919', '_': '/usr/bin/colcon', 'XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'XDG_DATA_DIRS_VSCODE_SNAP_ORIG': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'USERNAME': 'legionaire', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'HISTCONTROL': 'ignorespace', 'PATH': '/home/legionaire/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/legionaire/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/home/legionaire/.local/bin:/home/legionaire/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/erfan-PC:@/tmp/.ICE-unix/2418,unix/erfan-PC:/tmp/.ICE-unix/2418', 'GTK_EXE_PREFIX': '/snap/code/232/usr', 'INVOCATION_ID': '6ab3a64dea3b4f6082c6f80ff3cf8864', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':0', 'LOCPATH': '/snap/code/232/usr/lib/locale', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'GIO_MODULE_DIR_VSCODE_SNAP_ORIG': '', 'XDG_DATA_HOME': '/home/legionaire/snap/code/232/.local/share', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.4ZNON3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-1ec4d9d5d1.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'GSETTINGS_SCHEMA_DIR': '/home/legionaire/snap/code/232/.local/share/glib-2.0/schemas', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GTK_PATH_VSCODE_SNAP_ORIG': '', 'FONTCONFIG_FILE': '/etc/fonts/fonts.conf', 'GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG': '', 'GJS_DEBUG_OUTPUT': 'stderr', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'GIT_PAGER': 'cat', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/legionaire/chess_game/build/chess_gazebo', 'GIT_MERGE_AUTOEDIT': 'no', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/home/legionaire/snap/code/232/.local/share:/home/legionaire/snap/code/232:/snap/code/232/usr/share:/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA='}), 'shell': False}
+[0.020475] (chess_gazebo) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.099707] (-) TimerEvent: {}
+[0.200171] (-) TimerEvent: {}
+[0.300608] (-) TimerEvent: {}
+[0.400900] (-) TimerEvent: {}
+[0.501332] (-) TimerEvent: {}
+[0.601708] (-) TimerEvent: {}
+[0.702014] (-) TimerEvent: {}
+[0.802391] (-) TimerEvent: {}
+[0.902720] (-) TimerEvent: {}
+[1.003146] (-) TimerEvent: {}
+[1.103487] (-) TimerEvent: {}
+[1.203894] (-) TimerEvent: {}
+[1.304237] (-) TimerEvent: {}
+[1.404572] (-) TimerEvent: {}
+[1.504997] (-) TimerEvent: {}
+[1.605491] (-) TimerEvent: {}
+[1.705858] (-) TimerEvent: {}
+[1.806277] (-) TimerEvent: {}
+[1.906623] (-) TimerEvent: {}
+[2.006944] (-) TimerEvent: {}
+[2.107289] (-) TimerEvent: {}
+[2.207659] (-) TimerEvent: {}
+[2.308127] (-) TimerEvent: {}
+[2.408499] (-) TimerEvent: {}
+[2.465816] (chess_gazebo) StderrLine: {'line': b'Traceback (most recent call last):\n'}
+[2.466149] (chess_gazebo) StderrLine: {'line': b'  File "/opt/ros/jazzy/share/ament_cmake_core/cmake/package_templates/templates_2_cmake.py", line 21, in <module>\n'}
+[2.466292] (chess_gazebo) StderrLine: {'line': b'    from ament_package.templates import get_environment_hook_template_path\n'}
+[2.466421] (chess_gazebo) StderrLine: {'line': b"ModuleNotFoundError: No module named 'ament_package'\n"}
+[2.499489] (chess_gazebo) StderrLine: {'line': b'\x1b[31mCMake Error at /opt/ros/jazzy/share/ament_cmake_core/cmake/ament_cmake_package_templates-extras.cmake:41 (message):\n'}
+[2.499689] (chess_gazebo) StderrLine: {'line': b'  execute_process(/usr/bin/python3\n'}
+[2.499833] (chess_gazebo) StderrLine: {'line': b'  /opt/ros/jazzy/share/ament_cmake_core/cmake/package_templates/templates_2_cmake.py\n'}
+[2.499914] (chess_gazebo) StderrLine: {'line': b'  /home/legionaire/chess_game/build/chess_gazebo/ament_cmake_package_templates/templates.cmake)\n'}
+[2.500014] (chess_gazebo) StderrLine: {'line': b'  returned error code 1\n'}
+[2.500111] (chess_gazebo) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[2.500217] (chess_gazebo) StderrLine: {'line': b'  /opt/ros/jazzy/share/ament_cmake_core/cmake/ament_cmake_coreConfig.cmake:41 (include)\n'}
+[2.500345] (chess_gazebo) StderrLine: {'line': b'  /opt/ros/jazzy/share/ament_cmake/cmake/ament_cmake_export_dependencies-extras.cmake:15 (find_package)\n'}
+[2.500484] (chess_gazebo) StderrLine: {'line': b'  /opt/ros/jazzy/share/ament_cmake/cmake/ament_cmakeConfig.cmake:41 (include)\n'}
+[2.500612] (chess_gazebo) StderrLine: {'line': b'  CMakeLists.txt:9 (find_package)\n'}
+[2.500710] (chess_gazebo) StderrLine: {'line': b'\n'}
+[2.500780] (chess_gazebo) StderrLine: {'line': b'\x1b[0m\n'}
+[2.500848] (chess_gazebo) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[2.502922] (chess_gazebo) CommandEnded: {'returncode': 1}
+[2.508597] (-) TimerEvent: {}
+[2.529984] (chess_gazebo) JobEnded: {'identifier': 'chess_gazebo', 'rc': 1}
+[2.540761] (-) EventReactorShutdown: {}

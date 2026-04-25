@@ -1,0 +1,6 @@
+{
+  "package_name": "robotiq_2f_gripper_msgs",
+  "non_idl_tuples": [
+    "/home/legionaire/chess_game/src/robotiq_2f_gripper_ros2/robotiq_2f_gripper_msgs:action/MoveTwoFingerGripper.action"
+  ]
+}

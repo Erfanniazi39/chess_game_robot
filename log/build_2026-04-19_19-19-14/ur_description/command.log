@@ -1,0 +1,2 @@
+Invoking command in '/home/legionaire/chess_game/build/ur_description': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/legionaire/chess_game/src/ur_description -DCMAKE_INSTALL_PREFIX=/home/legionaire/chess_game/install/ur_description
+Invoked command in '/home/legionaire/chess_game/build/ur_description' returned '1': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/legionaire/chess_game/src/ur_description -DCMAKE_INSTALL_PREFIX=/home/legionaire/chess_game/install/ur_description

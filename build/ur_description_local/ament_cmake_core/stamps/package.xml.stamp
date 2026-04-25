@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>ur_description_local</name>
+  <version>0.0.0</version>
+  <description>Vendored UR description package for local robot model overrides.</description>
+  <maintainer email="dev@example.com">dev</maintainer>
+  <license>BSD-3-Clause</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+</package>

@@ -1,0 +1,26 @@
+[0.599s] Invoking command in '/home/legionaire/chess_game/src/robot_movement': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/legionaire/chess_game/build/robot_movement/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/legionaire/chess_game/install/robot_movement/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_movement build --build-base /home/legionaire/chess_game/build/robot_movement/build install --record /home/legionaire/chess_game/build/robot_movement/install.log --single-version-externally-managed install_data
+[0.809s] running egg_info
+[0.826s] writing ../../build/robot_movement/robot_movement.egg-info/PKG-INFO
+[0.826s] writing dependency_links to ../../build/robot_movement/robot_movement.egg-info/dependency_links.txt
+[0.827s] writing entry points to ../../build/robot_movement/robot_movement.egg-info/entry_points.txt
+[0.827s] writing requirements to ../../build/robot_movement/robot_movement.egg-info/requires.txt
+[0.827s] writing top-level names to ../../build/robot_movement/robot_movement.egg-info/top_level.txt
+[0.863s] reading manifest file '../../build/robot_movement/robot_movement.egg-info/SOURCES.txt'
+[0.863s] writing manifest file '../../build/robot_movement/robot_movement.egg-info/SOURCES.txt'
+[0.863s] running build
+[0.863s] running build_py
+[0.863s] copying robot_movement/manual_pick_demo.py -> /home/legionaire/chess_game/build/robot_movement/build/lib/robot_movement
+[0.864s] running install
+[0.870s] running install_lib
+[0.890s] copying /home/legionaire/chess_game/build/robot_movement/build/lib/robot_movement/manual_pick_demo.py -> /home/legionaire/chess_game/install/robot_movement/lib/python3.12/site-packages/robot_movement
+[0.890s] byte-compiling /home/legionaire/chess_game/install/robot_movement/lib/python3.12/site-packages/robot_movement/manual_pick_demo.py to manual_pick_demo.cpython-312.pyc
+[0.892s] running install_data
+[0.893s] copying package.xml -> /home/legionaire/chess_game/install/robot_movement/share/robot_movement
+[0.893s] copying launch/manual_pick_demo.launch.py -> /home/legionaire/chess_game/install/robot_movement/share/robot_movement/launch
+[0.893s] running install_egg_info
+[0.909s] removing '/home/legionaire/chess_game/install/robot_movement/lib/python3.12/site-packages/robot_movement-0.0.1-py3.12.egg-info' (and everything under it)
+[0.909s] Copying ../../build/robot_movement/robot_movement.egg-info to /home/legionaire/chess_game/install/robot_movement/lib/python3.12/site-packages/robot_movement-0.0.1-py3.12.egg-info
+[0.909s] running install_scripts
+[1.006s] Installing manual_pick_demo script to /home/legionaire/chess_game/install/robot_movement/lib/robot_movement
+[1.006s] writing list of installed files to '/home/legionaire/chess_game/build/robot_movement/install.log'
+[1.025s] Invoked command in '/home/legionaire/chess_game/src/robot_movement' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/legionaire/chess_game/build/robot_movement/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/legionaire/chess_game/install/robot_movement/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_movement build --build-base /home/legionaire/chess_game/build/robot_movement/build install --record /home/legionaire/chess_game/build/robot_movement/install.log --single-version-externally-managed install_data

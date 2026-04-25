@@ -1,0 +1,20 @@
+running egg_info
+writing ../../build/robot_movement/robot_movement.egg-info/PKG-INFO
+writing dependency_links to ../../build/robot_movement/robot_movement.egg-info/dependency_links.txt
+writing entry points to ../../build/robot_movement/robot_movement.egg-info/entry_points.txt
+writing requirements to ../../build/robot_movement/robot_movement.egg-info/requires.txt
+writing top-level names to ../../build/robot_movement/robot_movement.egg-info/top_level.txt
+reading manifest file '../../build/robot_movement/robot_movement.egg-info/SOURCES.txt'
+writing manifest file '../../build/robot_movement/robot_movement.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+byte-compiling /home/legionaire/chess_game/install/robot_movement/lib/python3.12/site-packages/robot_movement/manual_pick_demo.py to manual_pick_demo.cpython-312.pyc
+running install_data
+running install_egg_info
+removing '/home/legionaire/chess_game/install/robot_movement/lib/python3.12/site-packages/robot_movement-0.0.1-py3.12.egg-info' (and everything under it)
+Copying ../../build/robot_movement/robot_movement.egg-info to /home/legionaire/chess_game/install/robot_movement/lib/python3.12/site-packages/robot_movement-0.0.1-py3.12.egg-info
+running install_scripts
+Installing manual_pick_demo script to /home/legionaire/chess_game/install/robot_movement/lib/robot_movement
+writing list of installed files to '/home/legionaire/chess_game/build/robot_movement/install.log'

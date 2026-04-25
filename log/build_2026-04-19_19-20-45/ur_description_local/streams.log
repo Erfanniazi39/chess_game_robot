@@ -1,0 +1,302 @@
+[0.179s] Invoking command in '/home/legionaire/chess_game/build/ur_description_local': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/legionaire/chess_game/src/ur_description -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/legionaire/chess_game/install/ur_description_local
+[0.226s] -- The C compiler identification is GNU 13.3.0
+[0.274s] -- The CXX compiler identification is GNU 13.3.0
+[0.288s] -- Detecting C compiler ABI info
+[0.351s] -- Detecting C compiler ABI info - done
+[0.358s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.358s] -- Detecting C compile features
+[0.358s] -- Detecting C compile features - done
+[0.365s] -- Detecting CXX compiler ABI info
+[0.435s] -- Detecting CXX compiler ABI info - done
+[0.446s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.446s] -- Detecting CXX compile features
+[0.446s] -- Detecting CXX compile features - done
+[0.451s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.573s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.757s] -- Configuring done (0.6s)
+[0.760s] -- Generating done (0.0s)
+[0.761s] [33mCMake Warning:
+[0.761s]   Manually-specified variables were not used by the project:
+[0.761s] 
+[0.761s]     CATKIN_INSTALL_INTO_PREFIX_ROOT
+[0.761s] 
+[0.761s] [0m
+[0.762s] -- Build files have been written to: /home/legionaire/chess_game/build/ur_description_local
+[0.767s] Invoked command in '/home/legionaire/chess_game/build/ur_description_local' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/legionaire/chess_game/src/ur_description -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/legionaire/chess_game/install/ur_description_local
+[0.767s] Invoking command in '/home/legionaire/chess_game/build/ur_description_local': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/legionaire/chess_game/build/ur_description_local -- -j8 -l8
+[0.795s] Invoked command in '/home/legionaire/chess_game/build/ur_description_local' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/legionaire/chess_game/build/ur_description_local -- -j8 -l8
+[0.796s] Invoking command in '/home/legionaire/chess_game/build/ur_description_local': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/legionaire/chess_game/build/ur_description_local
+[0.802s] -- Install configuration: ""
+[0.802s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config
+[0.802s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur15
+[0.803s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur15/default_kinematics.yaml
+[0.803s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur15/physical_parameters.yaml
+[0.803s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur15/visual_parameters.yaml
+[0.803s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur15/joint_limits.yaml
+[0.803s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur10
+[0.803s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur10/default_kinematics.yaml
+[0.803s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur10/physical_parameters.yaml
+[0.803s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur10/visual_parameters.yaml
+[0.803s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur10/joint_limits.yaml
+[0.803s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur7e
+[0.803s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur7e/default_kinematics.yaml
+[0.803s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur7e/physical_parameters.yaml
+[0.803s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur7e/visual_parameters.yaml
+[0.803s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur7e/joint_limits.yaml
+[0.804s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur5
+[0.804s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur5/default_kinematics.yaml
+[0.804s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur5/physical_parameters.yaml
+[0.804s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur5/visual_parameters.yaml
+[0.804s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur5/joint_limits.yaml
+[0.804s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur5e
+[0.804s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur5e/default_kinematics.yaml
+[0.804s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur5e/physical_parameters.yaml
+[0.804s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur5e/visual_parameters.yaml
+[0.804s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur5e/joint_limits.yaml
+[0.804s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur16e
+[0.804s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur16e/default_kinematics.yaml
+[0.804s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur16e/physical_parameters.yaml
+[0.804s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur16e/visual_parameters.yaml
+[0.805s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur16e/joint_limits.yaml
+[0.805s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur20
+[0.805s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur20/default_kinematics.yaml
+[0.805s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur20/physical_parameters.yaml
+[0.805s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur20/visual_parameters.yaml
+[0.805s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur20/joint_limits.yaml
+[0.805s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur18
+[0.805s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur18/default_kinematics.yaml
+[0.805s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur18/physical_parameters.yaml
+[0.805s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur18/visual_parameters.yaml
+[0.805s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur18/joint_limits.yaml
+[0.805s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur10e
+[0.805s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur10e/default_kinematics.yaml
+[0.805s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur10e/physical_parameters.yaml
+[0.805s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur10e/visual_parameters.yaml
+[0.806s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur10e/joint_limits.yaml
+[0.806s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur30
+[0.806s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur30/default_kinematics.yaml
+[0.806s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur30/physical_parameters.yaml
+[0.806s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur30/visual_parameters.yaml
+[0.806s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur30/joint_limits.yaml
+[0.806s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur3e
+[0.806s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur3e/default_kinematics.yaml
+[0.806s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur3e/physical_parameters.yaml
+[0.806s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur3e/visual_parameters.yaml
+[0.806s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur3e/joint_limits.yaml
+[0.806s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur3
+[0.806s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur3/default_kinematics.yaml
+[0.806s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur3/physical_parameters.yaml
+[0.806s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur3/visual_parameters.yaml
+[0.807s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur3/joint_limits.yaml
+[0.807s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur12e
+[0.807s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur12e/default_kinematics.yaml
+[0.807s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur12e/physical_parameters.yaml
+[0.807s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur12e/visual_parameters.yaml
+[0.807s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur12e/joint_limits.yaml
+[0.807s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/initial_positions.yaml
+[0.807s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur8long
+[0.807s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur8long/default_kinematics.yaml
+[0.807s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur8long/physical_parameters.yaml
+[0.807s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur8long/visual_parameters.yaml
+[0.807s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/config/ur8long/joint_limits.yaml
+[0.807s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes
+[0.807s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur15
+[0.807s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur15/visual
+[0.807s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur15/visual/upperarm.dae
+[0.807s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur15/visual/UR15_DIFF_8bit_2K.jpg
+[0.807s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur15/visual/wrist3.dae
+[0.808s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur15/visual/forearm.dae
+[0.808s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur15/visual/wrist1.dae
+[0.808s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur15/visual/wrist2.dae
+[0.808s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur15/visual/shoulder.dae
+[0.808s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur15/visual/base.dae
+[0.808s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur15/collision
+[0.808s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur15/collision/wrist3.stl
+[0.808s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur15/collision/wrist2.stl
+[0.809s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur15/collision/upperarm.stl
+[0.809s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur15/collision/base.stl
+[0.809s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur15/collision/forearm.stl
+[0.809s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur15/collision/wrist1.stl
+[0.809s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur15/collision/shoulder.stl
+[0.809s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur15/LICENSE.txt
+[0.809s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur10
+[0.809s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur10/visual
+[0.809s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur10/visual/upperarm.dae
+[0.810s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur10/visual/wrist3.dae
+[0.810s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur10/visual/forearm.dae
+[0.811s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur10/visual/wrist1.dae
+[0.812s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur10/visual/wrist2.dae
+[0.813s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur10/visual/shoulder.dae
+[0.813s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur10/visual/base.dae
+[0.813s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur10/collision
+[0.813s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur10/collision/wrist3.stl
+[0.813s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur10/collision/wrist2.stl
+[0.813s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur10/collision/upperarm.stl
+[0.814s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur10/collision/base.stl
+[0.814s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur10/collision/forearm.stl
+[0.814s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur10/collision/wrist1.stl
+[0.814s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur10/collision/shoulder.stl
+[0.814s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur5
+[0.814s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur5/visual
+[0.814s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur5/visual/upperarm.dae
+[0.815s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur5/visual/wrist3.dae
+[0.815s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur5/visual/forearm.dae
+[0.816s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur5/visual/wrist1.dae
+[0.816s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur5/visual/wrist2.dae
+[0.817s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur5/visual/shoulder.dae
+[0.817s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur5/visual/base.dae
+[0.817s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur5/collision
+[0.817s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur5/collision/wrist3.stl
+[0.817s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur5/collision/wrist2.stl
+[0.817s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur5/collision/upperarm.stl
+[0.818s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur5/collision/base.stl
+[0.818s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur5/collision/forearm.stl
+[0.818s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur5/collision/wrist1.stl
+[0.818s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur5/collision/shoulder.stl
+[0.818s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur5e
+[0.819s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur5e/visual
+[0.819s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur5e/visual/upperarm.dae
+[0.819s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur5e/visual/wrist3.dae
+[0.819s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur5e/visual/forearm.dae
+[0.820s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur5e/visual/wrist1.dae
+[0.821s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur5e/visual/wrist2.dae
+[0.821s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur5e/visual/shoulder.dae
+[0.822s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur5e/visual/base.dae
+[0.822s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur5e/collision
+[0.822s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur5e/collision/wrist3.stl
+[0.822s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur5e/collision/wrist2.stl
+[0.822s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur5e/collision/upperarm.stl
+[0.823s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur5e/collision/base.stl
+[0.823s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur5e/collision/forearm.stl
+[0.823s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur5e/collision/wrist1.stl
+[0.823s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur5e/collision/shoulder.stl
+[0.823s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur16e
+[0.823s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur16e/visual
+[0.823s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur16e/visual/upperarm.dae
+[0.824s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur16e/visual/forearm.dae
+[0.825s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur16e/collision
+[0.825s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur16e/collision/upperarm.stl
+[0.825s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur16e/collision/forearm.stl
+[0.825s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur20
+[0.825s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur20/visual
+[0.826s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur20/visual/UR20_DIFF_8bit_2K.png
+[0.826s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur20/visual/upperarm.dae
+[0.826s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur20/visual/wrist3.dae
+[0.827s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur20/visual/forearm.dae
+[0.827s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur20/visual/wrist1.dae
+[0.827s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur20/visual/wrist2.dae
+[0.828s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur20/visual/shoulder.dae
+[0.828s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur20/visual/base.dae
+[0.828s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur20/collision
+[0.828s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur20/collision/wrist3.stl
+[0.828s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur20/collision/wrist2.stl
+[0.828s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur20/collision/upperarm.stl
+[0.828s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur20/collision/base.stl
+[0.828s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur20/collision/forearm.stl
+[0.829s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur20/collision/wrist1.stl
+[0.829s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur20/collision/shoulder.stl
+[0.829s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur20/LICENSE.txt
+[0.829s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur18
+[0.829s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur18/visual
+[0.829s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur18/visual/upperarm.dae
+[0.829s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur18/visual/forearm.dae
+[0.829s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur18/visual/UR18_DIFF_8bit_2K.jpg
+[0.829s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur18/collision
+[0.830s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur18/collision/upperarm.stl
+[0.830s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur18/collision/forearm.stl
+[0.830s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur18/LICENSE.txt
+[0.830s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur10e
+[0.830s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur10e/visual
+[0.830s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur10e/visual/upperarm.dae
+[0.831s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur10e/visual/wrist3.dae
+[0.831s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur10e/visual/forearm.dae
+[0.832s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur10e/visual/wrist1.dae
+[0.833s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur10e/visual/wrist2.dae
+[0.833s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur10e/visual/shoulder.dae
+[0.834s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur10e/visual/base.dae
+[0.834s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur10e/collision
+[0.835s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur10e/collision/wrist3.stl
+[0.835s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur10e/collision/wrist2.stl
+[0.835s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur10e/collision/upperarm.stl
+[0.835s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur10e/collision/base.stl
+[0.835s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur10e/collision/forearm.stl
+[0.835s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur10e/collision/wrist1.stl
+[0.835s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur10e/collision/shoulder.stl
+[0.835s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur30
+[0.835s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur30/visual
+[0.835s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur30/visual/upperarm.dae
+[0.836s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur30/visual/forearm.dae
+[0.836s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur30/visual/UR30_DIFF_8bit_2K.png
+[0.837s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur30/collision
+[0.837s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur30/collision/upperarm.stl
+[0.837s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur30/collision/forearm.stl
+[0.837s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur30/LICENSE.txt
+[0.837s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur3e
+[0.837s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur3e/visual
+[0.837s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur3e/visual/upperarm.dae
+[0.839s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur3e/visual/wrist3.dae
+[0.839s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur3e/visual/forearm.dae
+[0.839s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur3e/visual/wrist1.dae
+[0.840s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur3e/visual/wrist2.dae
+[0.840s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur3e/visual/shoulder.dae
+[0.841s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur3e/visual/base.dae
+[0.842s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur3e/collision
+[0.842s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur3e/collision/wrist3.stl
+[0.842s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur3e/collision/wrist2.stl
+[0.842s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur3e/collision/upperarm.stl
+[0.842s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur3e/collision/base.stl
+[0.842s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur3e/collision/forearm.stl
+[0.842s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur3e/collision/wrist1.stl
+[0.842s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur3e/collision/shoulder.stl
+[0.842s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur3
+[0.842s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur3/visual
+[0.843s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur3/visual/upperarm.dae
+[0.843s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur3/visual/wrist3.dae
+[0.844s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur3/visual/forearm.dae
+[0.844s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur3/visual/wrist1.dae
+[0.845s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur3/visual/wrist2.dae
+[0.846s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur3/visual/shoulder.dae
+[0.846s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur3/visual/base.dae
+[0.847s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur3/collision
+[0.847s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur3/collision/wrist3.stl
+[0.847s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur3/collision/wrist2.stl
+[0.847s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur3/collision/upperarm.stl
+[0.847s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur3/collision/base.stl
+[0.848s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur3/collision/forearm.stl
+[0.848s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur3/collision/wrist1.stl
+[0.848s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur3/collision/shoulder.stl
+[0.849s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur8long
+[0.849s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur8long/visual
+[0.849s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur8long/visual/upperarm.dae
+[0.849s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur8long/visual/forearm.dae
+[0.849s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur8long/visual/UR8Long_DIFF_8bit_2K.jpg
+[0.850s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur8long/collision
+[0.850s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur8long/collision/upperarm.stl
+[0.850s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur8long/collision/forearm.stl
+[0.850s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/meshes/ur8long/LICENSE.txt
+[0.850s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/urdf
+[0.850s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/urdf/inc
+[0.850s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/urdf/inc/ur_joint_control.xacro
+[0.850s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/urdf/inc/ur_transmissions.xacro
+[0.850s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/urdf/inc/ur_common.xacro
+[0.850s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/urdf/inc/ur_sensors.xacro
+[0.850s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/urdf/ur_macro.xacro
+[0.851s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/urdf/ros2_control_mock_hardware.xacro
+[0.851s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/urdf/ur.urdf.xacro
+[0.851s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/urdf/ur_mocked.urdf.xacro
+[0.851s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ament_index/resource_index/package_run_dependencies/ur_description_local
+[0.851s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ament_index/resource_index/parent_prefix_path/ur_description_local
+[0.851s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/environment/ament_prefix_path.sh
+[0.851s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/environment/ament_prefix_path.dsv
+[0.851s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/environment/path.sh
+[0.851s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/environment/path.dsv
+[0.851s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/local_setup.bash
+[0.851s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/local_setup.sh
+[0.852s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/local_setup.zsh
+[0.852s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/local_setup.dsv
+[0.852s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/package.dsv
+[0.852s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ament_index/resource_index/packages/ur_description_local
+[0.852s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/cmake/ur_description_localConfig.cmake
+[0.852s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/cmake/ur_description_localConfig-version.cmake
+[0.852s] -- Installing: /home/legionaire/chess_game/install/ur_description_local/share/ur_description_local/package.xml
+[0.853s] Invoked command in '/home/legionaire/chess_game/build/ur_description_local' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/legionaire/chess_game/build/ur_description_local

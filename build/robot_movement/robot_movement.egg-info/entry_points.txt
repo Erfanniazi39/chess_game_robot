@@ -1,0 +1,2 @@
+[console_scripts]
+manual_pick_demo = robot_movement.manual_pick_demo:main

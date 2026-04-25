@@ -1,0 +1,5 @@
+  File "/home/legionaire/chess_game/install/robot_movement/lib/python3.12/site-packages/robot_movement/manual_pick_demo.py", line 32
+    ros2 launch chess_gazebo chess_gazebo.launch.py use_sim_time:=true x_pos:=0.0 y_pos:=0.4 Y_orient:=0.0
+         ^^^^^^
+SyntaxError: invalid syntax
+

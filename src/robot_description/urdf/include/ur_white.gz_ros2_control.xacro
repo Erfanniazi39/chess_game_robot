@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://wiki.ros.org/xacro">
+
+    <xacro:macro name="ur_white_gz_ros2_control">
+
+		<gazebo>
+			<plugin filename="gz_ros2_control-system" name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+				<ros>
+					<namespace>/white</namespace>
+					<remapping>/robot_description:=/white/robot_description</remapping>
+				</ros>
+				<parameters>$(find robot_control)/config/ur_white_controllers.yaml</parameters>
+			</plugin>
+		</gazebo>
+
+    </xacro:macro>
+
+</robot>
